@@ -1,6 +1,6 @@
 import type { VercelRequest, VercelResponse } from '@vercel/node'
-import { sessionCookie } from '../../server/lib/auth'
-import { hasSameOrigin, requireMethod, sendError, sendJson } from '../../server/lib/http'
+import { sessionCookie } from '../../server/lib/auth.js'
+import { hasSameOrigin, requireMethod, sendError, sendJson } from '../../server/lib/http.js'
 
 export default function handler(req: VercelRequest, res: VercelResponse): void {
   if (!requireMethod(req, res, 'POST')) return

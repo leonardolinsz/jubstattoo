@@ -1,9 +1,9 @@
 import type { VercelRequest, VercelResponse } from '@vercel/node'
-import { loginSchema } from '../../src/lib/schemas'
-import { sessionCookie, signSession, SESSION_MAX_AGE_SECONDS } from '../../server/lib/auth'
-import { clientIp, hasSameOrigin, requireMethod, sendError, sendInternalError, sendJson } from '../../server/lib/http'
-import { clearLoginAttempts, isLoginBlocked, recordFailedLogin } from '../../server/lib/loginGuard'
-import { findUserByEmail, verifyPassword } from '../../server/lib/users'
+import { loginSchema } from '../../src/lib/schemas.js'
+import { sessionCookie, signSession, SESSION_MAX_AGE_SECONDS } from '../../server/lib/auth.js'
+import { clientIp, hasSameOrigin, requireMethod, sendError, sendInternalError, sendJson } from '../../server/lib/http.js'
+import { clearLoginAttempts, isLoginBlocked, recordFailedLogin } from '../../server/lib/loginGuard.js'
+import { findUserByEmail, verifyPassword } from '../../server/lib/users.js'
 
 const GENERIC_ERROR = 'Credenciais inválidas'
 

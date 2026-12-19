@@ -1,6 +1,6 @@
 import type { VercelRequest, VercelResponse } from '@vercel/node'
 import { SignJWT, jwtVerify } from 'jose'
-import { firstHeader, sendError } from './http'
+import { firstHeader, sendError } from './http.js'
 
 export const SESSION_COOKIE = 'jt_session'
 export const SESSION_MAX_AGE_SECONDS = 60 * 60 * 24 * 7

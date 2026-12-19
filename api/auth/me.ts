@@ -1,6 +1,6 @@
 import type { VercelRequest, VercelResponse } from '@vercel/node'
-import { currentUser } from '../../server/lib/auth'
-import { requireMethod, sendJson } from '../../server/lib/http'
+import { currentUser } from '../../server/lib/auth.js'
+import { requireMethod, sendJson } from '../../server/lib/http.js'
 
 export default async function handler(req: VercelRequest, res: VercelResponse): Promise<void> {
   if (!requireMethod(req, res, 'GET')) return

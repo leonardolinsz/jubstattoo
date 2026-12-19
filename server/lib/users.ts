@@ -1,5 +1,5 @@
 import bcrypt from 'bcryptjs'
-import { getSql } from './db'
+import { getSql } from './db.js'
 
 // Hash fixo (custo 12) de uma senha descartável. Usado para gastar o mesmo tempo de bcrypt
 // quando o e-mail não existe, evitando enumeração de usuários por diferença de latência.

@@ -1,6 +1,6 @@
-import { getSql } from './db'
-import type { AppointmentPayload } from '../../src/lib/schemas'
-import { spWallClockToUtc } from '../../src/lib/tz'
+import { getSql } from './db.js'
+import type { AppointmentPayload } from '../../src/lib/schemas.js'
+import { spWallClockToUtc } from '../../src/lib/tz.js'
 
 export interface AppointmentDto {
   id: string

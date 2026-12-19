@@ -1,5 +1,5 @@
-import { getSql } from './db'
-import { LOGIN_WINDOW_MINUTES, shouldBlockLogin } from './rateLimit'
+import { getSql } from './db.js'
+import { LOGIN_WINDOW_MINUTES, shouldBlockLogin } from './rateLimit.js'
 
 export async function isLoginBlocked(ip: string): Promise<boolean> {
   const sql = getSql()

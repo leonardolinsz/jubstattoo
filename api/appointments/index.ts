@@ -1,14 +1,14 @@
 import type { VercelRequest, VercelResponse } from '@vercel/node'
-import { appointmentInputSchema, rangeSchema } from '../../src/lib/schemas'
-import { requireUser } from '../../server/lib/auth'
+import { appointmentInputSchema, rangeSchema } from '../../src/lib/schemas.js'
+import { requireUser } from '../../server/lib/auth.js'
 import {
   computeInterval,
   findConflictingAppointment,
   insertAppointment,
   isExclusionViolation,
   listAppointments,
-} from '../../server/lib/appointments'
-import { hasSameOrigin, sendError, sendInternalError, sendJson } from '../../server/lib/http'
+} from '../../server/lib/appointments.js'
+import { hasSameOrigin, sendError, sendInternalError, sendJson } from '../../server/lib/http.js'
 
 export default async function handler(req: VercelRequest, res: VercelResponse): Promise<void> {
   if (req.method !== 'GET' && req.method !== 'POST') {
