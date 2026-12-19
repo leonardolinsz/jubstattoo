@@ -1,0 +1,31 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "lib": [
+      "ES2022"
+    ],
+    "types": [
+      "node"
+    ],
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noUncheckedIndexedAccess": true,
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "skipLibCheck": true,
+    "noEmit": true
+  },
+  "include": [
+    "api/**/*.ts",
+    "scripts/**/*.ts",
+    "server/**/*.ts",
+    "src/lib/schemas.ts",
+    "src/lib/tz.ts",
+    "src/lib/conflict.ts",
+    "src/lib/__tests__/*.ts",
+    "server/lib/__tests__/*.ts"
+  ]
+}
