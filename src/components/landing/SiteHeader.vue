@@ -1,6 +1,5 @@
 <script setup lang="ts">
 import { ref } from 'vue'
-import { RouterLink } from 'vue-router'
 
 const open = ref(false)
 const links = [
@@ -28,10 +27,6 @@ const links = [
           :href="l.href"
           class="min-h-11 py-3 text-sm font-medium hover:text-claro"
         >{{ l.label }}</a>
-        <RouterLink
-          to="/login"
-          class="min-h-11 py-3 text-sm text-creme/80 underline-offset-4 hover:text-claro hover:underline"
-        >Entrar</RouterLink>
       </nav>
 
       <button
@@ -67,13 +62,6 @@ const links = [
           >{{
             l.label
           }}</a>
-        </li>
-        <li>
-          <RouterLink
-            to="/login"
-            class="flex min-h-11 items-center py-2 hover:text-claro"
-            @click="open = false"
-          >Entrar</RouterLink>
         </li>
       </ul>
     </nav>
